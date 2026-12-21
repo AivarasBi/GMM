@@ -1,0 +1,25 @@
+set,horizon,block,portfolios,Reality Check p,SPA p (lower),SPA p (consistent),SPA p (upper),best yearly excess
+"main (fixed, gate on)",daily,10,90,0.9,0.578,0.881,0.899,0.09536818381164514
+"main (fixed, gate on)",daily,20,90,0.883,0.54,0.868,0.879,0.09536818381164514
+"main (fixed, gate on)",daily,40,90,0.877,0.498,0.846,0.881,0.09536818381164514
+"main (fixed, gate on)",weekly,10,180,0.835,0.808,0.875,0.879,0.11610112407298152
+"main (fixed, gate on)",weekly,20,180,0.811,0.818,0.881,0.881,0.11610112407298152
+"main (fixed, gate on)",weekly,40,180,0.819,0.834,0.893,0.893,0.11610112407298152
+"main (fixed, gate on)",monthly,10,180,0.607,0.388,0.616,0.616,0.08051014327741825
+"main (fixed, gate on)",monthly,20,180,0.595,0.372,0.581,0.581,0.08051014327741825
+"main (fixed, gate on)",monthly,40,180,0.586,0.316,0.546,0.546,0.08051014327741825
+"main (fixed, gate on)",all,10,450,0.946,0.881,0.955,0.958,0.11610112407298152
+"main (fixed, gate on)",all,20,450,0.949,0.903,0.967,0.973,0.11610112407298152
+"main (fixed, gate on)",all,40,450,0.961,0.901,0.978,0.981,0.11610112407298152
+"all four (fixed/quantile, gate on/off)",daily,10,360,0.842,0.945,0.998,0.999,0.2174995081752142
+"all four (fixed/quantile, gate on/off)",daily,20,360,0.812,0.93,0.997,0.998,0.2174995081752142
+"all four (fixed/quantile, gate on/off)",daily,40,360,0.79,0.905,0.996,0.998,0.2174995081752142
+"all four (fixed/quantile, gate on/off)",weekly,10,720,0.221,0.563,0.615,0.623,0.45633218874747405
+"all four (fixed/quantile, gate on/off)",weekly,20,720,0.19,0.558,0.624,0.63,0.45633218874747405
+"all four (fixed/quantile, gate on/off)",weekly,40,720,0.171,0.474,0.549,0.555,0.45633218874747405
+"all four (fixed/quantile, gate on/off)",monthly,10,720,0.421,0.272,0.366,0.366,0.2891773533935131
+"all four (fixed/quantile, gate on/off)",monthly,20,720,0.353,0.225,0.305,0.308,0.2891773533935131
+"all four (fixed/quantile, gate on/off)",monthly,40,720,0.331,0.144,0.192,0.194,0.2891773533935131
+"all four (fixed/quantile, gate on/off)",all,10,1800,0.292,0.547,0.677,0.692,0.45633218874747405
+"all four (fixed/quantile, gate on/off)",all,20,1800,0.266,0.339,0.436,0.446,0.45633218874747405
+"all four (fixed/quantile, gate on/off)",all,40,1800,0.246,0.321,0.399,0.416,0.45633218874747405

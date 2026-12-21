@@ -1,0 +1,44 @@
+test,expected,actual,ok
+cash growth over a weekend and one day,"[1.0, 1.0003, 1.0001]","[1.0, 1.0003, 1.0001]",True
+no interest,"[1.0, 1.0, 1.0]","[1.0, 1.0, 1.0]",True
+"one trade, value at the sell open",1.1,1.1,True
+"one trade, value at the end (in cash)",1.1,1.1,True
+invested share after the sale,0.0,0.0,True
+one trade with 10 bp costs,1.097802197802,1.097802197802,True
+costs paid,0.002097902098,0.002097902098,True
+"1 of 4 slots filled, invested share",0.25,0.25,True
+"1 of 4 slots filled, end value with interest",1.007776287518,1.007776287518,True
+top 2 of 3,"['A', 'C']","['A', 'C']",True
+k=None: all three bought,"['A', 'B', 'C']","['A', 'B', 'C']",True
+k=None: fully invested,1.0,1.0,True
+a stock without a buy signal is not bought,['A'],['A'],True
+"day 2 = (95, 96, 80, 82)",0.85,0.85,True
+"day 2 = (80, 81, 78, 79)",0.8,0.8,True
+"day 2 = (110, 130, 109, 120)",1.25,1.25,True
+"day 2 = (130, 131, 128, 129)",1.3,1.3,True
+"day 2 = (100, 126, 84, 100)",0.85,0.85,True
+"day 2 = (100, 110, 90, 100)",1.0,1.0,True
+no stop on the day of the purchase,0,0,True
+bought again after a stop,['A'],['A'],True
+value after buying again,1.02,1.02,True
+sold at the last close,0.5,0.5,True
+reason recorded,no price,no price,True
+fitted threshold,0.62,0.62,True
+share above it on validation,0.333333333333,0.333333333333,True
+first 20 thresholds unchanged by later predictions,True,True,True
+fixed threshold during the first 10 days,"[0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6]","[0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6]",True
+day 11 threshold = 75th percentile of the first 10,0.696163409823,0.696163409823,True
+a stock without a threshold is never bought,0,0,True
+"tradable states, balanced accuracy",[0],[0],True
+"tradable states, accuracy",[0],[0],True
+"tradable states, auc",[0],[0],True
+random gate keeps the number of tradable cells,1,1,True
+gate keeps only state 0 buys,20,20,True
+unknown state is closed,False,False,True
+top-1 hit rate of A minus its up-rate,0.0,0.0,True
+nothing tradable,0,0,True
+max drawdown,0.25,0.25,True
+yearly return over 731 days,0.099928291532,0.099928291532,True
+1/N daily: engine = targets over 892 periods,0.0,0.0,True
+1/N weekly: engine = targets over 185 periods,0.0,0.0,True
+1/N monthly: engine = targets over 41 periods,0.0,0.0,True

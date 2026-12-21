@@ -1,0 +1,41 @@
+ticker,name,sector,country,foreign,rank,dollar_vol_m,first_day,last_day,in_crisis_test
+TSLA,"Tesla, Inc.",Consumer Cyclical,United States,False,1,21972.1,2010-06-29,2026-07-29,False
+AAPL,Apple Inc.,Technology,United States,False,2,13290.2,2000-01-03,2026-07-29,True
+NVDA,NVIDIA Corporation,Technology,United States,False,3,9959.9,2000-01-03,2026-07-29,True
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,United States,False,4,9439.4,2000-01-03,2026-07-29,True
+AMD,"Advanced Micro Devices, Inc.",Technology,United States,False,5,8466.6,2000-01-03,2026-07-29,True
+MSFT,Microsoft Corporation,Technology,United States,False,6,8122.2,2000-01-03,2026-07-29,True
+META,"Meta Platforms, Inc.",Communication Services,United States,False,7,6064.6,2012-05-18,2026-07-29,False
+GOOGL,Alphabet Inc.,Communication Services,United States,False,8,3970.7,2004-08-19,2026-07-29,False
+NFLX,"Netflix, Inc.",Communication Services,United States,False,9,2911.0,2002-05-23,2026-07-29,False
+XOM,ExxonMobil Holdings Corporation,Energy,United States,False,10,1948.7,2000-01-03,2026-07-29,True
+PYPL,"PayPal Holdings, Inc.",Financial Services,United States,False,11,1658.7,2015-07-06,2026-07-29,False
+JPM,JP Morgan Chase & Co.,Financial Services,United States,False,12,1580.3,2000-01-03,2026-07-29,True
+BAC,Bank of America Corporation,Financial Services,United States,False,13,1558.9,2000-01-03,2026-07-29,True
+V,Visa Inc.,Financial Services,United States,False,14,1502.0,2008-03-19,2026-07-29,False
+CVX,Chevron Corporation,Energy,United States,False,15,1499.6,2000-01-03,2026-07-29,True
+BA,Boeing Company (The),Industrials,United States,False,16,1467.6,2000-01-03,2026-07-29,True
+UNH,UnitedHealth Group Incorporated,Healthcare,United States,False,17,1436.3,2000-01-03,2026-07-29,True
+INTC,Intel Corporation,Technology,United States,False,18,1406.8,2000-01-03,2026-07-29,True
+OXY,Occidental Petroleum Corporatio,Energy,United States,False,19,1402.6,2000-01-03,2026-07-29,True
+DIS,Walt Disney Company (The),Communication Services,United States,False,20,1396.7,2000-01-03,2026-07-29,True
+ADBE,Adobe Inc.,Technology,United States,False,21,1387.4,2000-01-03,2026-07-29,True
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,United States,False,22,1356.1,2000-01-03,2026-07-29,True
+CRM,"Salesforce, Inc.",Technology,United States,False,23,1310.2,2004-06-23,2026-07-29,False
+MU,"Micron Technology, Inc.",Technology,United States,False,24,1275.3,2000-01-03,2026-07-29,True
+QCOM,QUALCOMM Incorporated,Technology,United States,False,25,1205.1,2000-01-03,2026-07-29,True
+AVGO,Broadcom Inc.,Technology,United States,False,26,1200.8,2009-08-06,2026-07-29,False
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,United States,False,27,1182.7,2000-01-03,2026-07-29,True
+COST,Costco Wholesale Corporation,Consumer Defensive,United States,False,28,1163.4,2000-01-03,2026-07-29,True
+MA,Mastercard Incorporated,Financial Services,United States,False,29,1138.3,2006-05-25,2026-07-29,False
+JNJ,Johnson & Johnson,Healthcare,United States,False,30,1102.1,2000-01-03,2026-07-29,True
+WMT,Walmart Inc.,Consumer Defensive,United States,False,31,1037.6,2000-01-03,2026-07-29,True
+C,"Citigroup, Inc.",Financial Services,United States,False,32,1002.6,2000-01-03,2026-07-29,True
+MRNA,"Moderna, Inc.",Healthcare,United States,False,33,992.9,2018-12-07,2026-07-29,False
+WFC,Wells Fargo & Company,Financial Services,United States,False,34,972.4,2000-01-03,2026-07-29,True
+PG,Procter & Gamble Company (The),Consumer Defensive,United States,False,35,961.8,2000-01-03,2026-07-29,True
+PFE,"Pfizer, Inc.",Healthcare,United States,False,36,943.7,2000-01-03,2026-07-29,True
+CSCO,"Cisco Systems, Inc.",Technology,United States,False,37,914.7,2000-01-03,2026-07-29,True
+TXN,Texas Instruments Incorporated,Technology,United States,False,38,877.5,2000-01-03,2026-07-29,True
+KO,Coca-Cola Company (The),Consumer Defensive,United States,False,39,862.0,2000-01-03,2026-07-29,True
+LLY,Eli Lilly and Company,Healthcare,United States,False,40,856.3,2000-01-03,2026-07-29,True

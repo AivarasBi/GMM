@@ -1,0 +1,16 @@
+portfolio,measure,estimate,2.5%,97.5%
+"average main portfolio, daily",Sharpe,-0.017639277854405104,-0.8540669931759558,0.814375747309795
+"average main portfolio, daily",excess return per year,-0.10363630956261591,-0.23584471641294144,0.03676596271778541
+"average main portfolio, daily",Sharpe minus 1/N Sharpe,-0.3662544044457545,-0.8394700244269526,0.051149923982048796
+"average main portfolio, weekly",Sharpe,0.3828397584832442,-0.38861088854210324,1.2051100196014368
+"average main portfolio, weekly",excess return per year,-0.0699495955465229,-0.22019752299987191,0.09610787601545423
+"average main portfolio, weekly",Sharpe minus 1/N Sharpe,0.017374895675005275,-0.46477137390841616,0.49544680393741736
+"average main portfolio, monthly",Sharpe,0.20879943171377402,-0.5541038352822101,1.0163243323516826
+"average main portfolio, monthly",excess return per year,-0.0847935235202948,-0.2752291282060668,0.12069395214048109
+"average main portfolio, monthly",Sharpe minus 1/N Sharpe,-0.1146855389958879,-0.7544365727920254,0.4951049314799453
+picked on validation (fixed): knn_weekly_split_2000_T30 K=3,Sharpe,0.39742014590092595,-0.3681685202271965,1.1906580019997233
+picked on validation (fixed): knn_weekly_split_2000_T30 K=3,excess return per year,-0.017930998498871253,-0.18525992945788716,0.1569357417021637
+picked on validation (fixed): knn_weekly_split_2000_T30 K=3,Sharpe minus 1/N Sharpe,0.031955283092687026,-0.6632280796390602,0.6983370594716555
+picked on validation (quantile): knn_weekly_split_2000_T30 K=3,Sharpe,0.3047697625999772,-0.4960510250077922,1.1013864840492944
+picked on validation (quantile): knn_weekly_split_2000_T30 K=3,excess return per year,-0.04058885156555578,-0.2038601946803465,0.13803906542745464
+picked on validation (quantile): knn_weekly_split_2000_T30 K=3,Sharpe minus 1/N Sharpe,-0.06069510020826174,-0.763537061259913,0.6096394890598845

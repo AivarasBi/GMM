@@ -1,0 +1,16 @@
+portfolio,measure,estimate,2.5%,97.5%
+"average main portfolio, daily",Sharpe,0.4964930277414931,-0.31971452271048506,1.42885135955989
+"average main portfolio, daily",excess return per year,-0.14464924108033222,-0.19079004701257413,-0.09138249885182353
+"average main portfolio, daily",Sharpe minus 1/N Sharpe,-0.8146526486532455,-1.2012600565761191,-0.47743761589003003
+"average main portfolio, weekly",Sharpe,1.198566080968814,0.2705004276200349,2.240261153115506
+"average main portfolio, weekly",excess return per year,-0.09560119546657525,-0.16469380773048253,-0.02101739925630665
+"average main portfolio, weekly",Sharpe minus 1/N Sharpe,-0.12588535345191332,-0.4668070758417521,0.18632848604306376
+"average main portfolio, monthly",Sharpe,0.18520499080794744,-0.8243526654754874,1.1844901177574196
+"average main portfolio, monthly",excess return per year,-0.2108647511723631,-0.3505777611085913,-0.05727280354545161
+"average main portfolio, monthly",Sharpe minus 1/N Sharpe,-1.1512742521395265,-2.648405766463428,0.2573725266170375
+picked on validation (fixed): xgb_monthly_together_2000_T10 K=1,Sharpe,-0.5179012823840652,-1.351957304973071,0.5867857659003101
+picked on validation (fixed): xgb_monthly_together_2000_T10 K=1,excess return per year,-0.24281924085260007,-0.38536408892317886,-0.08955864351204759
+picked on validation (fixed): xgb_monthly_together_2000_T10 K=1,Sharpe minus 1/N Sharpe,-1.854380525331539,-3.1264224934533815,-0.45133622440038834
+picked on validation (quantile): xgb_monthly_together_2000_T10 K=1,Sharpe,-0.13798285241479652,-1.018251035366481,0.7400344893603167
+picked on validation (quantile): xgb_monthly_together_2000_T10 K=1,excess return per year,-0.22393866872004192,-0.3727838092768711,-0.05925737810107076
+picked on validation (quantile): xgb_monthly_together_2000_T10 K=1,Sharpe minus 1/N Sharpe,-1.4744620953622705,-2.7983032500815788,-0.20801875602686073
