@@ -1,0 +1,12 @@
+numpy==2.5.4
+pandas==3.0.6
+pyarrow==25.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==2.1.4
+tensorflow==2.21.0
+keras==3.15.1
+matplotlib==3.10.7
+yfinance==1.4.1
+ipykernel==7.4.0
+jupyterlab
