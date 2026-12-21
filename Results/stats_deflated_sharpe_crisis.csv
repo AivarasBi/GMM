@@ -1,0 +1,3 @@
+portfolio,trials,Sharpe (yearly),expected best by luck (yearly),deflated Sharpe ratio
+best main portfolio on the test period,450,3.883959021203599,3.2851339030181372,0.9035763326085928
+picked on validation (fixed): knn_weekly_split_2000_T30 K=3,450,0.397262282877458,3.2851339030181372,5.354223238298236e-11

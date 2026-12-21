@@ -1,0 +1,9 @@
+selection date,correlation limit,skipped for correlation,same as our 40,different stocks
+2020-12-31,0.8,8,31,"AAL, BKNG, CCL, CMCSA, GE, GILD, NOW, T, UAL"
+2020-12-31,0.85,1,33,"AAL, BKNG, DAL, GE, GILD, T, UAL"
+2020-12-31,0.9,1,33,"AAL, BKNG, DAL, GE, GILD, T, UAL"
+2020-12-31,0.92,1,33,"AAL, BKNG, DAL, GE, GILD, T, UAL"
+2022-12-31,0.8,8,36,"AMAT, BKNG, CMCSA, F"
+2022-12-31,0.85,1,40,
+2022-12-31,0.9,1,40,
+2022-12-31,0.92,1,40,

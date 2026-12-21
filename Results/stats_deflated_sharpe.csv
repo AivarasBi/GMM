@@ -1,0 +1,3 @@
+portfolio,trials,Sharpe (yearly),expected best by luck (yearly),deflated Sharpe ratio
+best main portfolio on the test period,1350,1.9673691598536973,2.0916134028357676,0.4034979115238139
+picked on validation (fixed): xgb_monthly_together_2000_T10 K=1,1350,-0.5176118711950028,2.0916134028357676,1.9372907689786774e-08
